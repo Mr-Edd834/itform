@@ -11,7 +11,7 @@ function feedback(){
      if(document.getElementById("CSS").checked){
         selectedSkills.push("CSS");
     }
-    else{
+    if(selectedSkills.length===0){
         selectedSkills.push("None");
     }
 
